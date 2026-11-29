@@ -1,0 +1,11 @@
+Ce que fait chaque version quand je maintiens :
+- Par Etat      : avance en continu jusqu'a la limite
+- Par evenement : avance d'un pas puis plus rien
+- Par axe       : avance d'un pas puis plus rien
+
+Ou j'ai deja vu le defaut de la premiere :
+
+Laquelle pour avancer, laquelle pour sauter, et pourquoi :
+- Avancer : par etat, car le jouer marche un continu, une repetition su run bouton pour cette action serai penible pour l'utilisateur
+
+- Sauter  : par evenement, un saut un bond, un evenement dont le pas ne change pas, pour un physique dont l'action est un nombre de pas physique, c'est l'ideal.
