@@ -11,8 +11,10 @@ int main(){
     int k;
     std::cin>>k;
     std::vector<int> fenetres(k);
+    if(k != 0){
     for(int i = 0; i < k; i++){
         std::cin>>fenetres[i];
+    }
     }
 
     int tours_monde = 0;
