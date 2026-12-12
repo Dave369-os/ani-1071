@@ -4,10 +4,12 @@
 
 int main() {
     int nb_var;
+
     std::cin >> nb_var;
     std::vector<std::string> noms_var(nb_var);
     for (int i = 0; i < nb_var; ++i) std::cin >> noms_var[i];
 
+    
     std::vector<std::string> ref_val(nb_var);
     for (int i = 0; i < nb_var; ++i) std::cin >> ref_val[i];
 
