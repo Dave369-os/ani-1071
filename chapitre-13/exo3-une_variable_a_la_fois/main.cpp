@@ -4,12 +4,10 @@
 
 int main() {
     int nb_var;
-
     std::cin >> nb_var;
     std::vector<std::string> noms_var(nb_var);
     for (int i = 0; i < nb_var; ++i) std::cin >> noms_var[i];
 
-    
     std::vector<std::string> ref_val(nb_var);
     for (int i = 0; i < nb_var; ++i) std::cin >> ref_val[i];
 
@@ -32,7 +30,6 @@ int main() {
         diffs[e] = d;
     }
 
-    // Y a-t-il une REFERENCE parmi les essais ?
     bool a_reference = false;
     std::string resultat_ref;
     for (int e = 0; e < nb_essais; ++e) {
@@ -56,10 +53,10 @@ int main() {
 
         std::cout << noms_essai[e] << ' ' << d << ' ' << statut << '\n';
 
-        // Le bilan ne compte que si on a une référence pour comparer
-        if (a_reference && d == 1) {
+        if (d == 1) {
             concluants++;
-            if (!cause_trouvee && res_essai[e] != resultat_ref) {
+            // Cause seulement si on a une référence pour comparer
+            if (a_reference && !cause_trouvee && res_essai[e] != resultat_ref) {
                 for (int i = 0; i < nb_var; ++i) {
                     if (vals_essai[e][i] != ref_val[i]) {
                         cause = noms_var[i];
