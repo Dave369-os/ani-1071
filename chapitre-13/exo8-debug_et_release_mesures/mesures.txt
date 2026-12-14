@@ -1,0 +1,8 @@
+debug, essai 1 : 499 centiemes
+debug, essai 2 : 509 centiemes
+debug, essai 3 : 499 centiemes
+
+
+release, essai 1 : 501 centiemes
+release, essai 2 : 501 centiemes
+release, essai 3 : 501 centiemes

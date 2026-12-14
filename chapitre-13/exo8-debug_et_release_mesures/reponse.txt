@@ -1,0 +1,5 @@
+Mes deux rapports : 18 660 864 / 6 976 000 = 2.67
+
+Ce qui occupe la difference de taille : En debug, l'execution contient les symboles de debogages, les noms des fonctions, les infos pour le debogage et le code n'est pas optimise.En release, tout ca est enleve. 
+
+Ce que j'aurais conclu en mesurant en Debug : J'aurais conclut qu emon jeu etait 3 fois plus lent qu'il ne l'est vraiment chez le joueur.
