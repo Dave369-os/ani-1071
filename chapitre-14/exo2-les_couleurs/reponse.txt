@@ -1,8 +1,8 @@
 Ce qui change entre A et B :
-Seuls les symboles affiches changent.
+Seuls les symboles affichés changent. Dans le scénario A, la ligne 3 est ".jvvo" et la ligne 4 est "cjjoo", alors que dans le scénario B, la ligne 3 est ".2337" et la ligne 4 est "12237". Par exemple, la lettre T devient "v" en A et "3" en B, la lettre O devient "j" en A et "2" en B, la lettre L devient "o" en A et "7" en B. L'apparence à l'écran est donc complètement différente.
 
 Ce qui ne change jamais :
-La position des cases.
+La grille de départ est la même dans A et B, la position des cases vides ne change jamais : la première ligne reste "....." dans les deux sorties, et les "." restent aux mêmes places. Le nombre de cases pleines ne change jamais non plus : les deux sorties finissent par la même ligne "CASES 10". La forme des pièces, leur place et leur nombre sont identiques, seule leur représentation change.
 
 puis Pourquoi la couleur n'est pas une regle :
 Si c'etait le cas, changer de palette changerait la grille ou le nombre de cases, or ce n'est pas le cas.
