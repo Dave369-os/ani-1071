@@ -1,0 +1,9 @@
+Le passage qui demande un saut precis : 
+Le passage qui demande un saut precis est le trou "TROU 5 7 OUVERT"
+
+Ce que le verificateur ne voit pas : 
+Le verificateur ne voit pas les trous, les pieces et les longueurs de lignes. Il ne voit pas si le niveau est aumusant, si le saut est possible avec la hauteur du saut, si les pieces sont bien placees, ou si le joueur peut atteindre le trou sans etre bloaue par un mur.
+Il ne verifie pas si le niveau est trop facile ou trop difficile, s'il y a un debut et une fin, ou si les plateformes en l'air sont atteignales.
+
+puis Pourquoi un niveau se teste : 
+Parcequ'a l'oeil nu, on ne voit que ce qu'on voulais faire, alorss que le test voit ce qu'on a vraiment ecrit et si le joueur vraiment finir.
