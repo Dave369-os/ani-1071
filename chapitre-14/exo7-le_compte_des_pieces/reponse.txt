@@ -7,6 +7,6 @@ Le test qui dit gagne :
 
 J'ai pris le même niveau, avec une seule pièce, mais avec le déplacement "1 0" au lieu de "-1 0". Le joueur va en "2 1", il marche sur la pièce et la ramasse. Mon programme doit afficher "2 1 RESTE AUCUNE" puis "GAGNE AU PAS 1". C'est le premier pas où il ne reste plus rien, donc c'est là qu'il gagne, pas avant, pas après.
 
-puis Pourquoi le premier compte le plus : 
+Pourquoi le premier compte le plus : 
 
 Si le programme dit gagné trop tôt, par exemple quand il reste encore une pièce, le joueur croit qu'il a fini alors que le niveau n'est pas terminé. Personne ne va signaler ce bug, parce que le jeu dit "gagné", le joueur est content et il passe au niveau suivant en pensant avoir tout ramassé. C'est un défaut silencieux. Le test "pas encore" est donc le plus important : il prouve que le programme attend vraiment la dernière pièce, et que le "GAGNE AU PAS" ne s'affiche qu'au premier pas où il ne reste vraiment "AUCUNE" pièce.
