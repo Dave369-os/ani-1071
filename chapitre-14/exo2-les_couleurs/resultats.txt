@@ -1,0 +1,15 @@
+Scénario B :
+
+.....
+..v..
+.jvvo
+cjjvo
+CASES 10
+
+Scénario B :
+
+.....
+..3..
+.2337
+12237
+CASES 10

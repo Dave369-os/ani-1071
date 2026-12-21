@@ -1,0 +1,9 @@
+Ce qui change entre A et B :
+Seuls les symboles affiches changent.
+
+Ce qui ne change jamais :
+La position des cases.
+
+puis Pourquoi la couleur n'est pas une regle :
+Si c'etait le cas, changer de palette changerait la grille ou le nombre de cases, or ce n'est pas le cas.
+La palette ne fait que decider quel symbole montrer a l'ecran pour chaque lettre. 
